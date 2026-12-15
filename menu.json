@@ -397,7 +397,7 @@
       "nome": "COMBO DOIS AMORES",
       "descricao": "Pizza grande salgada + doce, 2 sabores + Guaraná 1L + borda catupiry/cheddar grátis ter–qui.",
       "preco": 54.99,
-      "img": "https://raw.githubusercontent.com/fornodacasa-teste/forno-da-casa-dados/main/static/img/2 amores 99.jpg",
+      "img": "https://raw.githubusercontent.com/fornodacasa-teste/forno-da-casa-dados/main/static/img/guarana 1l.png",
       "disponivel": true,
       "grupos": [
         "sabores-combo",
