@@ -414,7 +414,7 @@
       "descricao": "2 pizzas grandes + Guaraná Antarctica 1,5L. Sabores: Calabresa, Portuguesa, Mussarela, Mista, Marguerita, Bacon, Frango.",
       "preco": 89.99,
       "img": "https://raw.githubusercontent.com/fornodacasa-teste/forno-da-casa-dados/main/static/img/familia-99.jpg",
-      "disponivel": true,
+      "disponivel": false,
       "grupos": [
         "sabores-combo",
         "bebida-combo-guarana15",
