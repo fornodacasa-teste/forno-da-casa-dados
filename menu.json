@@ -427,7 +427,7 @@
       "nome": "COMBO INDIVIDUAL",
       "descricao": "Pizza média + Guaraná Antarctica 600ml.",
       "preco": 30.99,
-      "img": "https://raw.githubusercontent.com/fornodacasa-teste/forno-da-casa-dados/main/static/img/individual-99.jpg",
+      "img": "https://raw.githubusercontent.com/fornodacasa-teste/forno-da-casa-dados/main/static/img/noite-da-galera-99.jpg",
       "disponivel": true,
       "grupos": [
         "sabores-combo",
